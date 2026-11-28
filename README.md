@@ -2,7 +2,7 @@ Blender plugin for uncertainty assessment of hypothetical 3D reconstruction of l
 
 <h3 align="center">
  
------> [Download the Blender plugin (6.0.0 Beta) from here!](https://github.com/Riccardo-Foschi/Blender-Uncertainty-Calculator/releases/download/v6.0/AU_VR.zip) <-----
+-----> [Download the Blender plugin (6.0.0 Beta) from here!](https://github.com/Riccardo-Foschi/Blender-Uncertainty-Calculator/releases/download/v6.5.0/AU_VR.zip) <-----
 
 <sub> [Video tutorials Playlist here](https://youtube.com/playlist?list=PLLmlU1B4q43scy1ThLHEWiLueoWRum8pR&si=VojWHCa3DOwLsFzG) </sub>
  
