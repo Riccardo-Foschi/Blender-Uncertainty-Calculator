@@ -20,6 +20,12 @@ The following image shows the plugin tabs and buttons and explains the tools for
 The following image shows the plugin tabs and buttons and explains the tools for uncertainty assessment (v3.9):
 <img src="https://github.com/user-attachments/assets/1818fe78-8388-4ee5-bcb5-0beb17ed2354" alt="Tutorial" width="800" height="">
 
+More recent releases of the plugin added the following features:
+- sources support (the sources are images embedded to the Blender file that can be linked to specific 3D elements and commented individually)
+- annotations support (text notes can be added to the Blender file and linked to individual 3D objects)
+- IFC format export import (the Blender file can be converted and exported into IFC so that the enriched model can also be explored in thirdparty software packages without loss of information)
+
+
 
 Use the following image as an aid to assign the correct Uncertainty Level (v3.9):
 <img src="https://github.com/user-attachments/assets/14ff314c-132e-4539-b206-ca6142247d37" alt="YES/NO Flow Chart" width="800" height="">
